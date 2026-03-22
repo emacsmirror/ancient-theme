@@ -5,12 +5,17 @@
 ;; Package-Requires: ((emacs "29.1"))
 ;; Keywords: faces, theme
 ;; URL: https://github.com/thomasbestvina/ancient-theme
-
+;; SPDX-License-Identifier: MIT
 
 ;;; Commentary:
-;; This theme originally started with a rice around kenshi/caves of qud vibes, but it's turned into a very usable theme I've started using for many things.
+;; This theme inspired by kenshi/qud
 
 ;;; Code:
+
+;;;###autoload
+(when load-file-name
+  (add-to-list 'custom-theme-load-path
+               (file-name-directory load-file-name)))
 
 (deftheme ancient "A theme about ruins.")
 
